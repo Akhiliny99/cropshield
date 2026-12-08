@@ -1,0 +1,13 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments and local state
+.env
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ipynb_checkpoints/
